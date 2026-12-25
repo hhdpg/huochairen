@@ -1,0 +1,31 @@
+# OS / IDE
+.DS_Store
+.idea/
+*.iml
+
+# Skill install (1.6 GB, external repo)
+.stickman-video-director/
+.claude/
+
+# Python virtualenv
+tenbagger/.venv/
+
+# Scratch probe projects
+tenbagger/scratch*/
+tenbagger/dev/
+
+# Study / QA frame extracts (regenerable)
+tenbagger/refstudy/
+tenbagger/project/frames/
+tenbagger/project/render-comparison/
+tenbagger/project/preview-comparison/
+tenbagger/project/render-captions/
+tenbagger/project/preview-captions/
+
+# Intermediate TTS/audio sources
+tenbagger/work/tts/
+tenbagger/work/tts_probe/
+
+# Python cache
+__pycache__/
+*.pyc

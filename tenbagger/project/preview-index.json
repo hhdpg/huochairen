@@ -1,0 +1,25 @@
+{
+  "schema": "b-style-acceptance-index/1",
+  "style": "B6",
+  "ratio": "9:16",
+  "output_sha256": "b4dc1f7e47000f5f9e9562c00eceb73d1ba1b3b7d89698495d829896a3171011",
+  "test_only": false,
+  "verdict": "pass",
+  "reports": [
+    {
+      "kind": "motion",
+      "review": {
+        "file": "/Users/xie_cd/workproject/huochairen/tenbagger/project/preview-review.json",
+        "sha256": "bdaff098a48a6eb3c99f2a8af01a950de40c314d78d5c2c72e6719475e005a6b"
+      },
+      "acceptance": {
+        "file": "/Users/xie_cd/workproject/huochairen/tenbagger/project/preview-receipt.json",
+        "sha256": "fda6b8189d8ee9d7abe0a8d27c3410d48a6d519401df5d15365e967543f08a23"
+      },
+      "render_report": {
+        "file": "/Users/xie_cd/workproject/huochairen/tenbagger/project/preview.json",
+        "sha256": "be5c3973c49a39430bc868232cce34d2c4c47ba8d053b8b2521b3374f9ddc2a1"
+      }
+    }
+  ]
+}

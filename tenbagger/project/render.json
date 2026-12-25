@@ -1,0 +1,279 @@
+{
+  "inputs": {
+    "project.json": "9d1d5cc756fa1a3a5eb0f9818fee37ed196a51d7fc859c5fe806723cbae432fa",
+    "story.txt": "826308b07f0877ed6e6300ef9702f424592d45875e565b21b417cb2bbb0928be",
+    "shots.json": "b5aa91625ed9edf326c30a55c71b1c02b3c7d5669dee46dc1244941bb74fbd79",
+    "mix.wav": "ba83255dbe38505e8521575cf9061c957b0b26437bad07ae9d3d3b670e1e7505",
+    "captions.json": "8cea3ddc5c1ba59a8fc0443c4a4835370b1aafbed7f16c83d97b75c380e64b8f",
+    "words.json": "16e2827a781c5719b750e015aaf6c9f13b11e00c1226c1e433dfe45187b40dd1"
+  },
+  "font": "/System/Library/Fonts/STHeiti Medium.ttc",
+  "fingerprint": "e8ca07f404d1f9f3d3cee84077272c498dcdd4aff4ec9a82915f359f136b69a2",
+  "test_only": false,
+  "warnings": [],
+  "motion": {
+    "shots": [
+      {
+        "start": 0,
+        "end": 3.15,
+        "aimWidths": 0.304,
+        "turnDegrees": 6.668,
+        "logSpanTravel": 0.639,
+        "logDistanceTravel": 0.32,
+        "peakAt": 0.833,
+        "holdSeconds": 0.1
+      },
+      {
+        "start": 3.15,
+        "end": 5.6,
+        "aimWidths": 0.108,
+        "turnDegrees": 6.179,
+        "logSpanTravel": 0.426,
+        "logDistanceTravel": 0.223,
+        "peakAt": 3.767,
+        "holdSeconds": 0.1
+      },
+      {
+        "start": 5.6,
+        "end": 9.35,
+        "aimWidths": 0.196,
+        "turnDegrees": 8.119,
+        "logSpanTravel": 0.602,
+        "logDistanceTravel": 0.314,
+        "peakAt": 8.533,
+        "holdSeconds": 0.2
+      },
+      {
+        "start": 9.35,
+        "end": 12.6,
+        "aimWidths": 0.245,
+        "turnDegrees": 14.301,
+        "logSpanTravel": 0.426,
+        "logDistanceTravel": 0.333,
+        "peakAt": 11.967,
+        "holdSeconds": 0.1
+      },
+      {
+        "start": 12.6,
+        "end": 14.75,
+        "aimWidths": 0.309,
+        "turnDegrees": 6.389,
+        "logSpanTravel": 0.396,
+        "logDistanceTravel": 0.255,
+        "peakAt": 14.433,
+        "holdSeconds": 0.1
+      },
+      {
+        "start": 14.75,
+        "end": 16.05,
+        "aimWidths": 0.076,
+        "turnDegrees": 29.407,
+        "logSpanTravel": 0.058,
+        "logDistanceTravel": 0.067,
+        "peakAt": 15.733,
+        "holdSeconds": 0.033
+      },
+      {
+        "start": 16.05,
+        "end": 18.42,
+        "aimWidths": 0.114,
+        "turnDegrees": 25.716,
+        "logSpanTravel": 0.147,
+        "logDistanceTravel": 0.091,
+        "peakAt": 17.833,
+        "holdSeconds": 0.1
+      },
+      {
+        "start": 18.42,
+        "end": 21.05,
+        "aimWidths": 0.233,
+        "turnDegrees": 5.425,
+        "logSpanTravel": 0.411,
+        "logDistanceTravel": 0.187,
+        "peakAt": 20.533,
+        "holdSeconds": 0.133
+      },
+      {
+        "start": 21.05,
+        "end": 23.7,
+        "aimWidths": 0.17,
+        "turnDegrees": 7.924,
+        "logSpanTravel": 0.323,
+        "logDistanceTravel": 0.252,
+        "peakAt": 22.467,
+        "holdSeconds": 0.1
+      },
+      {
+        "start": 23.7,
+        "end": 26.65,
+        "aimWidths": 0.426,
+        "turnDegrees": 4.434,
+        "logSpanTravel": 0.168,
+        "logDistanceTravel": 0.072,
+        "peakAt": 23.833,
+        "holdSeconds": 0.067
+      },
+      {
+        "start": 26.65,
+        "end": 28.8,
+        "aimWidths": 0.045,
+        "turnDegrees": 6.277,
+        "logSpanTravel": 0.231,
+        "logDistanceTravel": 0.217,
+        "peakAt": 27.333,
+        "holdSeconds": 0.133
+      },
+      {
+        "start": 28.8,
+        "end": 30.3,
+        "aimWidths": 0.046,
+        "turnDegrees": 5.765,
+        "logSpanTravel": 0.054,
+        "logDistanceTravel": 0,
+        "peakAt": 29.7,
+        "holdSeconds": 0.333
+      },
+      {
+        "start": 30.3,
+        "end": 33.4,
+        "aimWidths": 0.06,
+        "turnDegrees": 4.099,
+        "logSpanTravel": 0.092,
+        "logDistanceTravel": 0.071,
+        "peakAt": 32.867,
+        "holdSeconds": 0.567
+      },
+      {
+        "start": 33.4,
+        "end": 35.8,
+        "aimWidths": 0.117,
+        "turnDegrees": 5.224,
+        "logSpanTravel": 0.174,
+        "logDistanceTravel": 0.073,
+        "peakAt": 33.867,
+        "holdSeconds": 0.2
+      },
+      {
+        "start": 35.8,
+        "end": 38.2,
+        "aimWidths": 0.064,
+        "turnDegrees": 9.244,
+        "logSpanTravel": 0.228,
+        "logDistanceTravel": 0.114,
+        "peakAt": 36.233,
+        "holdSeconds": 0.233
+      },
+      {
+        "start": 38.2,
+        "end": 42.9,
+        "aimWidths": 0.127,
+        "turnDegrees": 5.403,
+        "logSpanTravel": 0.213,
+        "logDistanceTravel": 0.154,
+        "peakAt": 40.733,
+        "holdSeconds": 0.467
+      },
+      {
+        "start": 42.9,
+        "end": 45.45,
+        "aimWidths": 0.075,
+        "turnDegrees": 32.733,
+        "logSpanTravel": 0.339,
+        "logDistanceTravel": 0.147,
+        "peakAt": 43.6,
+        "holdSeconds": 0.167
+      },
+      {
+        "start": 45.45,
+        "end": 48.8,
+        "aimWidths": 0.046,
+        "turnDegrees": 37.519,
+        "logSpanTravel": 0.246,
+        "logDistanceTravel": 0.137,
+        "peakAt": 47,
+        "holdSeconds": 0.133
+      },
+      {
+        "start": 48.8,
+        "end": 50.85,
+        "aimWidths": 0.071,
+        "turnDegrees": 5.156,
+        "logSpanTravel": 0.084,
+        "logDistanceTravel": 0.048,
+        "peakAt": 49.233,
+        "holdSeconds": 1.267
+      },
+      {
+        "start": 50.85,
+        "end": 53.75,
+        "aimWidths": 0.047,
+        "turnDegrees": 12.307,
+        "logSpanTravel": 0.28,
+        "logDistanceTravel": 0.16,
+        "peakAt": 51.267,
+        "holdSeconds": 0.167
+      },
+      {
+        "start": 53.75,
+        "end": 56.25,
+        "aimWidths": 0.061,
+        "turnDegrees": 34.14,
+        "logSpanTravel": 0.241,
+        "logDistanceTravel": 0.107,
+        "peakAt": 54.067,
+        "holdSeconds": 0.1
+      },
+      {
+        "start": 56.25,
+        "end": 60,
+        "aimWidths": 0.024,
+        "turnDegrees": 3.431,
+        "logSpanTravel": 0.147,
+        "logDistanceTravel": 0.146,
+        "peakAt": 57,
+        "holdSeconds": 0.7
+      }
+    ],
+    "flags": [],
+    "probe_seconds": [
+      0.833,
+      3.767,
+      8.533,
+      11.967,
+      14.433,
+      15.733,
+      17.833,
+      20.533,
+      22.467,
+      23.833,
+      27.333,
+      29.7,
+      32.867,
+      33.867,
+      36.233,
+      40.733,
+      43.6,
+      47,
+      49.233,
+      51.267,
+      54.067,
+      57
+    ],
+    "guidance": "Inspect peaks, holds and cut continuity at 1×. Show the cause, carry a visible subject through depth, reveal the result, then settle. Deliberate stillness needs visible action or a reaction. Metrics alone never certify direction."
+  },
+  "video": "render.mp4",
+  "video_sha256": "0082d3dc994cc65dfad57993cf8fc452db5995d8f854bce0cb9a30557a132e3c",
+  "ratio": "9:16",
+  "engine": "b6-studio-62",
+  "technical_fixture": false,
+  "purpose": "production",
+  "technical_status": "pass",
+  "kind": "render",
+  "time_range": {
+    "start": 0,
+    "end": 60
+  },
+  "width": 1080,
+  "height": 1920,
+  "delivery_ready": false
+}

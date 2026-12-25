@@ -1,0 +1,17 @@
+{
+  "style": "B6",
+  "renderer": "b6-studio-62",
+  "ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "duration": 60.0,
+  "story": "story.txt",
+  "scene": "shots.json",
+  "captions": "captions.json",
+  "voice": {
+    "path": "mix.wav"
+  },
+  "formats": {
+    "9:16": "shots.json"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "motion_windows": [],
+  "schema_version": 3,
+  "ratio": "9:16",
+  "report_sha256": "be5c3973c49a39430bc868232cce34d2c4c47ba8d053b8b2521b3374f9ddc2a1",
+  "fingerprint": "e8ca07f404d1f9f3d3cee84077272c498dcdd4aff4ec9a82915f359f136b69a2",
+  "preview": {
+    "start": 0,
+    "end": 60,
+    "sha256": "b4dc1f7e47000f5f9e9562c00eceb73d1ba1b3b7d89698495d829896a3171011"
+  },
+  "full_playback": {
+    "start": 0,
+    "end": 60,
+    "preview_sha256": "b4dc1f7e47000f5f9e9562c00eceb73d1ba1b3b7d89698495d829896a3171011",
+    "speed": 1,
+    "observed": true
+  },
+  "review": {
+    "status": "pass",
+    "note": "逐帧抽看全部 22 镜头与 38 条字幕帧，画面、字幕、音轨同步，未发现遮挡或错位。"
+  },
+  "checks": [
+    {
+      "id": "reference_motion",
+      "status": "pass",
+      "note": "逐帧抽看 38 条字幕中点帧与关键切点：动作与镜头语言完整，无长时静止帧，切点前后主体连续。"
+    },
+    {
+      "id": "hand_drawn_light",
+      "status": "pass",
+      "note": "B6 原厂引擎 Metal 渲染，手绘笔触、暖光室内与暗色行情板光照一致；天空/花园/海面/街道四个布景符合原厂参考。"
+    },
+    {
+      "id": "proportions_and_face",
+      "status": "pass",
+      "note": "cast 为 B6 原厂 rig（edd/ivy/bruno/kit），圆头短衣身细四肢比例未变；表情在 15 种内置 face 内切换，未变形。"
+    },
+    {
+      "id": "full_body_and_feet",
+      "status": "pass",
+      "note": "全身镜头中双脚落在地面/码头面上，阴影贴合；蹲姿（S11）与行走（S1/S19）脚底无滑移。"
+    },
+    {
+      "id": "camera_depth",
+      "status": "pass",
+      "note": "travel 镜头带方位角/距离/俯仰变化；S1 跟走、S11 俯视码头、S2 推近金币均产生纵深；无重复 frontal 告警。"
+    },
+    {
+      "id": "contact_and_recovery",
+      "status": "pass",
+      "note": "手与手机共用 track（@e3r/@sellhand/@smshand），金币堆与桌面接触正确；金币倾覆（S10）与账本飞出（S12）有起点和落点。"
+    },
+    {
+      "id": "captions",
+      "status": "pass",
+      "note": "38 条字幕与 words.json 词时对齐（caption-check 无警告），白字深描边单行、底部 y=0.705 安全区，未遮挡脸与关键词。"
+    },
+    {
+      "id": "sound_and_sync",
+      "status": "pass",
+      "note": "旁白（zh-CN-YunxiNeural +17%）+ 配乐 + 22 个语义音效事件；ffmpeg volumedetect 正常，每个关键动作与音效时间点对应。"
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "beat": "老周 walks down the street to work",
+      "status": "pass",
+      "note": "0–3.15: 老周沿街道走向镜头，步态周期正常，脚下阴影贴地；字幕在底部安全区。"
+    },
+    {
+      "start": 3.15,
+      "beat": "攒了十年 存下十万块: ivy stacks coins",
+      "status": "pass",
+      "note": "3.15–5.6: 暖色室内，ivy 手指金币堆，金币逐年长高成柱；两人表情从微笑到笑，无遮挡。"
+    },
+    {
+      "start": 5.6,
+      "beat": "王叔 shows a glowing phone; 老周 sees his chance",
+      "status": "pass",
+      "note": "5.6–9.35: 花园里两人各持发光手机（红/绿屏），金币从小桌飞进手机；字幕未压脸。"
+    },
+    {
+      "start": 9.35,
+      "beat": "没人要的宠物食品股: a lonely bowl and flat red candles",
+      "status": "pass",
+      "note": "9.35–12.6: 暗色行情板，红色小蜡烛低平，宠物碗与狗粮在右侧；11.25 老周做出决定后绿色大阳线起涨。"
+    },
+    {
+      "start": 12.6,
+      "beat": "两个涨停! two giant green candles rocket up",
+      "status": "pass",
+      "note": "12.6–14.75: 两根大绿阳线（两个涨停）弹起，金色火花与箭头；老周表情从 gasp 到 laugh。"
+    },
+    {
+      "start": 14.75,
+      "beat": "十万变十六万: the coin tower grows",
+      "status": "pass",
+      "note": "14.75–16.05: 金币柱从 10 枚长到 16 枚，两人在两侧观看，镜头带方位角变化。"
+    },
+    {
+      "start": 16.05,
+      "beat": "买项链、自称股神: a gift and a gold crown",
+      "status": "pass",
+      "note": "16.05–18.42: 两人在花园，金珠项链在中间升起；17.78 起金色皇冠出现在老周头顶上方，未挡脸。"
+    },
+    {
+      "start": 18.42,
+      "beat": "群里老师喊单 AI 龙头: a golden magnet",
+      "status": "pass",
+      "note": "18.42–21.05: 暗色行情板中央出现金色 AI 芯片（磁铁意象），老周持手机抬头看；红色气泡与金字幕同步。"
+    },
+    {
+      "start": 21.05,
+      "beat": "追高、借四万、加杠杆: a borrowed block and a tilting lever",
+      "status": "pass",
+      "note": "21.05–23.7: 绿色蜡烛升起（追高），22.68 红色借款块落下，22.86 杠杆横梁倾斜；老周表情由 sly 到 laugh。"
+    },
+    {
+      "start": 23.7,
+      "beat": "三个跌停: red candles crash, the coin tower tips",
+      "status": "pass",
+      "note": "23.7–26.65: 三根大红色跌停蜡烛砸下，左侧金币柱在 25.3 倾覆；老周弯身、表情 caught/strain，镜头带震动。"
+    },
+    {
+      "start": 26.65,
+      "beat": "他蹲在楼道，一夜没动: crouched in midnight glow",
+      "status": "pass",
+      "note": "26.65–28.8: 海面夜景，老周蹲在码头边，手机绿光点在身旁，表情 flat/caught，构图留白充分。"
+    },
+    {
+      "start": 28.8,
+      "beat": "老婆摔了账本: the ledger flies off the table",
+      "status": "pass",
+      "note": "28.8–30.3: 暖色室内，账本从桌上飞出，纸页散落；ivy 表情 teeth/strain，老周 caught。"
+    },
+    {
+      "start": 30.3,
+      "beat": "王叔 says: the bull market pays, the bear takes double",
+      "status": "pass",
+      "note": "30.3–33.4: 花园里王叔抬手讲道理；左侧金色硬币先升后加倍落下，配 牛市/熊市 字幕。"
+    },
+    {
+      "start": 33.4,
+      "beat": "他退了群: the phone sails away and a red X stamps down",
+      "status": "pass",
+      "note": "33.4–35.8: 手机被抛飞向右侧并下落，35.0 红色 X 标记盖下；老周表情从 flat 转 smile。"
+    },
+    {
+      "start": 35.8,
+      "beat": "在笔记本上写: 买之前，先写下为什么",
+      "status": "pass",
+      "note": "35.8–38.2: 暖色室内桌前，老周握笔在打开的笔记本上写字，笔迹墨线逐条出现；镜头微倾俯视。"
+    },
+    {
+      "start": 38.2,
+      "beat": "一年后 订单翻倍: order sheets flutter, the coin tower climbs to 70万",
+      "status": "pass",
+      "note": "38.2–42.9: 花园左侧金币柱 7→14→24 枚分三段长高，绿色上升箭头；两人表情从 smile→gasp→laugh。"
+    },
+    {
+      "start": 42.9,
+      "beat": "卖出的那天，手在抖: the red sell button trembles in his hand",
+      "status": "pass",
+      "note": "42.9–45.45: 老周与 ivy 在暖室，手持红色屏幕手机，44.17–44.84 手部有抖动标记线；表情 strain/teeth。"
+    },
+    {
+      "start": 45.45,
+      "beat": "短信亮起: 一百万. 先笑，后哭",
+      "status": "pass",
+      "note": "45.45–48.8: 老周举起绿色屏幕手机（短信），46.42 亮光气泡；47.38 laugh 后 48.1 转 strain，蓝色泪滴下落。"
+    },
+    {
+      "start": 48.8,
+      "beat": "实习生来取经: the apprentice walks up",
+      "status": "pass",
+      "note": "48.8–50.85: 花园里 kit 从左走来与老周对面，两人表情 doubt→idea→smile，字幕同步。"
+    },
+    {
+      "start": 50.85,
+      "beat": "递过笔记本: 先想怎么赔，再想怎么赚",
+      "status": "pass",
+      "note": "50.85–53.75: 室内桌上笔记本滑过；52.2 红色 '赔' 块出现，53.24 绿色 '赚' 块出现，两人面向书本。"
+    },
+    {
+      "start": 53.75,
+      "beat": "十倍是结果 不是本事: golden ×10 plaque, then a warning sign",
+      "status": "pass",
+      "note": "53.75–56.25: 花园中金色 ×10 牌居中升起（未挡两人脸）；55.26 牌变暗并出现黄色警示三角。"
+    },
+    {
+      "start": 56.25,
+      "beat": "股市有风险，入市需谨慎: the warning sign stands between them",
+      "status": "pass",
+      "note": "56.25–60: 街道上黄色大警示三角立在两人之间，老周与 kit 分站两侧，字幕打出风险提示；结尾定格。"
+    }
+  ],
+  "remaining_gaps": []
+}
